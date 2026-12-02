@@ -1,0 +1,23 @@
+﻿SOURCES file=source-register.csv count=20
+[OK] seq=1 status=200 attempt=1 https://www.ycombinator.com/about/
+[OK] seq=2 status=200 attempt=1 https://www.ycombinator.com/apply/
+[OK] seq=3 status=200 attempt=1 https://bookface.ycombinator.com/
+[OK] seq=4 status=200 attempt=1 https://www.ycombinator.com/demoday
+[OK] seq=5 status=200 attempt=1 https://www.ycombinator.com/demoday/faq/
+[OK] seq=6 status=200 attempt=1 https://www.ycombinator.com/blog/startup-library
+[OK] seq=7 status=200 attempt=1 https://www.ycombinator.com/library
+[OK] seq=8 status=200 attempt=1 https://www.ycombinator.com/startupschool
+[OK] seq=9 status=200 attempt=1 https://www.techstars.com/about
+[OK] seq=10 status=200 attempt=1 https://www.techstars.com/faq
+[OK] seq=11 status=200 attempt=1 https://www.techstars.com/portfolio
+[OK] seq=12 status=200 attempt=1 https://www.techstars.com/for/alumni
+[OK] seq=13 status=200 attempt=1 https://www.techstars.com/investor-reveal
+[OK] seq=14 status=200 attempt=1 https://www.techstars.com/blog/program-news/supercharging-introductions-for-techstars-portfolio-companies-with-bridge
+[OK] seq=15 status=200 attempt=1 https://help.techstars.com/support/solutions/articles/4000215875-what-resources-are-available-for-techstars-alumni-
+[OK] seq=16 status=200 attempt=1 https://www.techstars.com/blog/founder-advice/inside-a-techstars-accelerator-what-to-expect-from-the-three-months
+[OK] seq=17 status=200 attempt=1 https://www.techstars.com/blog/insights-and-trends/applying-to-techstars-tips-from-our-managing-directors
+[OK] seq=18 status=200 attempt=1 https://www.techstars.com/alumni-help
+[OK] seq=19 status=200 attempt=1 https://www.techstars.com/investors
+[OK] seq=20 status=200 attempt=1 https://www.techstars.com/for/mentors
+SUMMARY total=20 ok=20 fail=0
+exit=0
